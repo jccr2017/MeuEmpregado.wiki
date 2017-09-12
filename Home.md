@@ -8,7 +8,7 @@
 
 2.Especificação de Caso de Uso
 
-Neste caso de uso será feito o gerenciamento do quadro de funcionários, o empregador vai colocar alguns dados simples, como: A função que ele está procurando, o estado que ele procura o empregado e a cidade. Estes dados vão ser filtrados e comparados no banco de dados. Após a pesquisa ser feita, os resultados compatíveis vão ser mostrados na tela.
+Neste caso de uso será feito o gerenciamento do quadro de funcionários, o empregador vai colocar alguns dados simples, como: A função que ele está procurando. Os dados vão ser filtrados e comparados no banco de dados. Após a pesquisa ser feita, os resultados compatíveis vão ser mostrados na tela.
 
 2.1 Atores
 
