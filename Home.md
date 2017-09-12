@@ -41,5 +41,7 @@ Fluxo Alternativo (7): Empregado não cadastrado. A) Empregado seleciona "Cadast
 Só aparecerão na lista os empregados do mesmo estado e cidade e função selecionadas no combo box.
 
 Protótipos de Telas
-https://camo.githubusercontent.com/5c4ecc9c8f510641dab800c85051101fe9c005f3/68747470733a2f2f692e696d6775722e636f6d2f65793731644b6c2e6a7067
+
+![Prot](https://camo.githubusercontent.com/5c4ecc9c8f510641dab800c85051101fe9c005f3/68747470733a2f2f692e696d6775722e636f6d2f65793731644b6c2e6a7067)
+
 
