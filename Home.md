@@ -12,7 +12,7 @@ Neste caso de uso será feito o gerenciamento do quadro de funcionários, o empr
 
 2.1 Atores
 
-Empregador, Administrador e Funcionário
+Empregador,Funcionário
 
 2.2 Pré-Condições
 
