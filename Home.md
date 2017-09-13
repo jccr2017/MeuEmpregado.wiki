@@ -8,7 +8,7 @@
 
 1.1-**Descrição de casos de uso**
 
-1.1.1-**Caso de Uso: **
+1.1.1- **Caso de Uso: **
 Avaliar Funcionário.
 
 **Ator(es):**
