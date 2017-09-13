@@ -165,7 +165,7 @@ O sistema apresenta uma mensagem de erro.
 O sistema não concretiza a contratação do funcionário.
 
 ------------------------------------------------------------------------------------------------------------------------
-2-**Protótipos de Telas**
+2-**Protótipo de Tela**
 
 ![Prot](https://camo.githubusercontent.com/5c4ecc9c8f510641dab800c85051101fe9c005f3/68747470733a2f2f692e696d6775722e636f6d2f65793731644b6c2e6a7067)
 
