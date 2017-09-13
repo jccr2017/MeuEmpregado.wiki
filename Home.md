@@ -82,7 +82,7 @@ Então o empregador recebe a resposta de sua solicitação.
 O funcionário aceitou ser contratado.
 O empregador contratou o funcionário.
 
-** Fluxo Alternativo**
+** Fluxo Alternativo **
 
  Fluxo Alternativo(1):
 O empregador solicita a listagem dos funcionários.
