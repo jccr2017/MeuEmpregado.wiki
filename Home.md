@@ -61,6 +61,7 @@ O sistema retorna uma mensagem dizendo que ele precisa , preencher a caixa de pe
 
 ** Fluxo de Exceção:**
 O empregador procura determinado funcionário cadastrado recentemente.
+
 O sistema não consegue retornar o funcionário.
  
 
