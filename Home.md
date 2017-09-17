@@ -71,10 +71,11 @@ O sistema não consegue retornar o funcionário.
 Contratar Funcionário.
 
 **Ator(es):**
-Empregador,Funcionário.
+Empregador.
 
 **Pré-Condições:**
- O empregador deve se cadastrar,entrar em sua conta, e clicar na opção listar funcionários.
+ O empregador deve se cadastrar,entrar em sua conta, e clicar na opção listar funcionários,enviar solicitação
+de contratação para o funcionário, e o funcionário terá de aceitar a solicitação de contratação. 
 
 **Fluxo Principal:**
 O empregador solicita a listagem dos funcionários.
