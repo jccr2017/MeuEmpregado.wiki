@@ -7,7 +7,9 @@
 
 
 -----------------------------------------------------------------------------------------------------------
-1.1-**Caso de Uso: **
+1.1-**Descrição dos casos de uso**
+
+1.1.1-**Caso de Uso: **
 Procurar funcionário.
 
 **Ator(es):**
@@ -41,7 +43,7 @@ O sistema não consegue retornar o funcionário.
 
 
 ------------------------------------------------------------------------------------------------------------------
-1.2-**Caso de Uso: **
+1.1.2-**Caso de Uso: **
 Contratar Funcionário.
 
 **Ator(es):**
@@ -83,7 +85,7 @@ O sistema exibe mensagem de erro.
 
 
 -------------------------------------------------------------------------------------------------------------------
-1.3-**Caso de Uso: **
+1.1.3-**Caso de Uso: **
 Demitir Funcionário.
 
 **Ator(es):**
@@ -115,7 +117,7 @@ O sistema exibe uma mensagem de erro.
 
 
 ---------------------------------------------------------------------------------------------------------------------
-1.4-**Caso de Uso: **
+1.1.4-**Caso de Uso: **
 Aceitar ou recusar contratação.
 
 **Ator(es):**
