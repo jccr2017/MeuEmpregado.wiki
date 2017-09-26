@@ -4,36 +4,10 @@
 
 ![](https://3.bp.blogspot.com/-v86Yr_cqF_8/Wbh8vk5EoaI/AAAAAAAAACM/icwdJW-_saQo0xall-EOGiANDF9z3hNIACLcBGAs/s1600/UseCase%2BDiagram0.jpg)
 
---------------------------------------------------------------------------------------------------------------
 
-1.1-**Descrição de casos de uso**
-
-1.1.1- **Caso de Uso: **
-Avaliar Funcionário.
-
-**Ator(es):**
-Empregador.
-
-**Pré-Condições:**
- O empregador deve ter contratado um funcionário, para poder avalia-lo.
-
-**Fluxo Principal:**
-O empregador procura determinado funcionário.
-O empregador seleciona determinado funcionário.
-O empregador avalia o funcionário em questão.
-
-** Fluxo Alternativo**
-O empregador procura determinado funcionário.
-O empregador seleciona determinado funcionário.
-O empregador não avalia o funcionário em questão.
-
-** Fluxo de Exceção**
-O empregador procura determinado funcionário.
-O empregador não consegue achar o funcionário que ele queria achar.
-O sistema retorna uma mensagem de erro.
 
 -----------------------------------------------------------------------------------------------------------
-1.1.2-**Caso de Uso: **
+1.1.1-**Caso de Uso: **
 Procurar funcionário por filtro.
 
 **Ator(es):**
@@ -67,7 +41,7 @@ O sistema não consegue retornar o funcionário.
 
 
 ------------------------------------------------------------------------------------------------------------------
-1.1.3-**Caso de Uso: **
+1.1.2-**Caso de Uso: **
 Contratar Funcionário.
 
 **Ator(es):**
@@ -109,7 +83,7 @@ O sistema exibe mensagem de erro.
 
 
 -------------------------------------------------------------------------------------------------------------------
-1.1.4-**Caso de Uso: **
+1.1.3-**Caso de Uso: **
 Demitir Funcionário.
 
 **Ator(es):**
@@ -141,7 +115,7 @@ O sistema exibe uma mensagem de erro.
 
 
 ---------------------------------------------------------------------------------------------------------------------
-1.1.5-**Caso de Uso: **
+1.1.4-**Caso de Uso: **
 Aceitar ou recusar contratação.
 
 **Ator(es):**
