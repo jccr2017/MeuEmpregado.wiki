@@ -2,7 +2,7 @@
 
 1-**Diagrama de Casos de Uso**
 
-![](https://4.bp.blogspot.com/-BheoaMPmXe4/Wcm3REBWtFI/AAAAAAAAACc/aWw1LrJSfsY56OYLs15c1Qy03uAW6bwXACLcBGAs/s1600/UseCase%2BDiagram0.jpg)
+![](https://raw.githubusercontent.com/jccr2017/MeuEmpregado/master/Imagens/UseCase%20Diagram0.jpg)
 
 
 
