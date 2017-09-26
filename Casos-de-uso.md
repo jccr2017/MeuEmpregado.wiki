@@ -8,7 +8,7 @@
 
 -----------------------------------------------------------------------------------------------------------
 1.1.1-**Caso de Uso: **
-Procurar funcionário por filtro.
+Procurar funcionário.
 
 **Ator(es):**
 Empregador.
