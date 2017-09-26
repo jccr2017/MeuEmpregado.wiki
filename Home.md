@@ -1,4 +1,5 @@
-Seja bem-vindo!</br>
+Seja bem-vindo!
+
 -**Gerenciar Funcionários**
 
 José Carlos,Thiago
